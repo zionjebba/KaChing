@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-syne: 'Syne', sans-serif;
+    --font-dm-sans: 'DM Sans', sans-serif;
+    --font-dm-mono: 'DM Mono', monospace;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 5px; height: 5px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #e4e4e7; border-radius: 99px; }
+  ::-webkit-scrollbar-thumb:hover { background: #d4d4d8; }
+}
+
+@layer utilities {
+  .font-display { font-family: var(--font-syne); }
+  .font-sans    { font-family: var(--font-dm-sans); }
+  .font-mono    { font-family: var(--font-dm-mono); }
+}
