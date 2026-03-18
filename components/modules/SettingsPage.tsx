@@ -15,7 +15,7 @@ export default function SettingsPage() {
   const { toast } = useApp();
   const [tab, setTab] = useState("company");
 
-  const [company, setCompany] = useState({ name: "StockWise Co.", email: "info@stockwise.com", phone: "+1 (555) 000-0000", address: "123 Business Ave, City, ST 00000", currency: "USD" });
+  const [company, setCompany] = useState({ name: "KaChing", email: "info@kaching.com", phone: "+1 (555) 000-0000", address: "123 Business Ave, City, ST 00000", currency: "USD" });
   const [tax, setTax]   = useState({ name: "Sales Tax", rate: "8" });
   const [notifs, setNotifs] = useState({ lowStock: true, dailySummary: false, weeklyReport: true });
   const setC = (k: string, v: string) => setCompany((p) => ({ ...p, [k]: v }));
